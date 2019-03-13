@@ -1,6 +1,6 @@
 # Seasons Hard Strategy Guide
 
-This document details tricks that are in Seasons hard logic.
+This document details tricks and obscurities that are in Seasons hard logic.
 
 ## General
 
@@ -21,6 +21,7 @@ This document details tricks that are in Seasons hard logic.
 	- Water in Goron Mountain cave
 	- Lava between north & south Subrosia
 	- Lava in Subrosia on Temple Remains portal screen
+
   Specific multi-directional bomb jumps are detailed later in this document.
 
 ## Overworld
