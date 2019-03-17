@@ -1,5 +1,3 @@
-# Seasons Hard Logic Strategy Guide
-
 This document details tricks and obscurities that are in Seasons hard logic.
 
 ## General
