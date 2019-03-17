@@ -1,4 +1,4 @@
-# Seasons Hard Strategy Guide
+# Seasons Hard Logic Strategy Guide
 
 This document details tricks and obscurities that are in Seasons hard logic.
 
