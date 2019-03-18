@@ -32,8 +32,8 @@ This document details tricks and obscurities that are in Seasons hard logic.
 
 ## Overworld
 
-- Manip 100-rupee drops using the shovel, for infinite rupees in logic. Hard
-  reset, mash through the title screen (it rolls RNG every frame), make 7
+- RNG manip 100-rupee drops using the shovel, for infinite rupees in logic.
+  Hard reset, mash through the title screen (it rolls RNG every frame), make 7
   screen transitions, and dig until the 100-rupee drop. Make sure not to delay
   the dig after the Rope, since the Rope also rolls RNG periodically.
   [[Video]](https://streamable.com/dlyvy)
