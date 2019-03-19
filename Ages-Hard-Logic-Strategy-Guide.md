@@ -2,9 +2,9 @@ This document details tricks and obscurities that are in Ages hard logic.
 
 ## General
 
-- Use Mystery Seeds to light torches (1 in 4 chance of success). This is only
+- Use mystery seeds to light torches (1 in 4 chance of success). This is only
   in logic for rooms with no more than 2 torches.
-- Get Scent Seeds from the plants in D3.
+- Get scent seeds from the plants in D3.
 - Get bombs from Head Thwomp or Goron Shooting Gallery (200-299 rupees).
 - Get a random potion from Maple instead of buying one from Syrup.
 - Use bomb boosts to increase jump distance. Drop a bomb near the gap you're

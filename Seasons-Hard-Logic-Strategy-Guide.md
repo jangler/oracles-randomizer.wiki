@@ -2,14 +2,14 @@ This document details tricks and obscurities that are in Seasons hard logic.
 
 ## General
 
-- Use Mystery Seeds to light torches (1 in 4 chance of success). This is only
+- Use mystery seeds to light torches (1 in 4 chance of success). This is only
   in logic for rooms with no more than 2 torches.
 - Get various types of seeds from sources other than trees:
-	- Pegasus Seeds from Subrosia Market (requires shield)
-	- Ember Seeds from the plants in Agunima's room in D4
-	- Ember Seeds from the Armos puzzle chest in D5
-	- Ember Seeds from the plants in the first Poe Sister's room in D7
-	- Mystery Seeds from Frypolar's room in D8
+	- Pegasus seeds from Subrosia Market (requires shield)
+	- Ember seeds from the plants in Agunima's room in D4
+	- Ember seeds from the Armos puzzle chest in D5
+	- Ember seeds from the plants in the first Poe Sister's room in D7
+	- Mystery seeds from Frypolar's room in D8
 - Get bombs from the plants in D2.
 - Use bomb boosts to increase jump distance. Drop a bomb near the gap you're
   jumping, move slightly closer to the gap, and jump in the desired direction
