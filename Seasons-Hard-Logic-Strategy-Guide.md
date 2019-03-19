@@ -16,7 +16,8 @@ This document details tricks and obscurities that are in Seasons hard logic.
   as the bomb explodes and hits you. Buffering the simultaneous jump +
   directional input by holding the relevant buttons while closing a menu makes
   the trick easier.
-  Strict horizontal and vertical bomb jumps include:
+
+  Strictly horizontal and vertical bomb jumps include:
 	- Lava between Mt. Cucco portal and Subrosia Market
 	- Water between D5 entrance and minecart room
 	- Lava before cave entrance in Temple Remains

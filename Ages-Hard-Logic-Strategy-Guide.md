@@ -8,11 +8,15 @@ This document details tricks and obscurities that are in Ages hard logic.
   in logic for rooms with no more than 2 torches.
 - Get Scent Seeds from the plants in D3.
 - Get bombs from Head Thwomp or Goron Shooting Gallery (200-299 rupees).
+- Get a random potion from Maple instead of buying one from Syrup.
 - Use bomb boosts to increase jump distance. Drop a bomb near the gap you're
   jumping, move slightly closer to the gap, and jump in the desired direction
   as the bomb explodes and hits you. Buffering the simultaneous jump +
   directional input by holding the relevant buttons while closing a menu makes
   the trick easier.
+
+  I think the only relevant strictly horizontal or vertical bomb jump is across
+  the water channels in past Rolling Ridge Base.
 
   Specific multi-directional bomb jumps are detailed later in this document,
   with video examples.
@@ -56,6 +60,16 @@ This document details tricks and obscurities that are in Ages hard logic.
   [[Video]](https://streamable.com/e3qgf)
 - Hit the lever for the vanilla D3 boss key chest using a spin slash through
   the wall. [[Video]](https://streamable.com/glehv)
+- Hit levers for the bridges in D3 by:
+	1. Using boomerang + seeds or feather in the first room.
+	2. Using a bush + bracelet + toss ring + seeds or feather + a pot in the
+	   first room.
+	3. Using feather + sword + switch hook in the second room.
+	4. Using feather + sword + a pot + bracelet + toss ring in the second room.
+	5. Using seeds + feather + ember/scent/mystery seeds from satchel in the
+	   second room.
+
+  [[Video]](https://streamable.com/6uo8u)
 - Get two small key chests in D4 by hitting switches with feather + boomerang.
   [[Video]](https://streamable.com/2behr)
 - Use the Peace Ring to throw bombs at the Stalfos in D4 from a minecart.
