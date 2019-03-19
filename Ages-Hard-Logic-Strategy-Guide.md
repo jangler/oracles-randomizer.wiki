@@ -2,6 +2,21 @@ This document details tricks and obscurities that are in Ages hard logic.
 
 **This is a work in progress. Not all hard logic items are documented yet.**
 
+## General
+
+- Use Mystery Seeds to light torches (1 in 4 chance of success). This is only
+  in logic for rooms with no more than 2 torches.
+- Get Scent Seeds from the plants in D3.
+- Get bombs from Head Thwomp or Goron Shooting Gallery (200-299 rupees).
+- Use bomb boosts to increase jump distance. Drop a bomb near the gap you're
+  jumping, move slightly closer to the gap, and jump in the desired direction
+  as the bomb explodes and hits you. Buffering the simultaneous jump +
+  directional input by holding the relevant buttons while closing a menu makes
+  the trick easier.
+
+  Specific multi-directional bomb jumps are detailed later in this document,
+  with video examples.
+
 ## Overworld Present
 
 - RNG manip 100-rupee drops using the shovel, for infinite rupees in logic.
@@ -21,9 +36,22 @@ This document details tricks and obscurities that are in Ages hard logic.
 - Patch swordless: push into a corner until all beetles are stacked together,
   then use shield, shovel, scent seeds, switch hook, or boomerang.
   [[Video]](https://streamable.com/iznvd)
+- Guard skip: Enter Ambi's palace by using pegasus seeds, dropping a scent seed
+  on the ground to alert the guards at the entrance, waiting a moment, then
+  running past them. Some people use a sword slash to time the duration of the
+  wait. [[Video]](https://streamable.com/68dd7)
+- Use a bomb+seed jump to reach the final book in the library trial without
+  using the Book of Seals. [[Video]](https://streamable.com/jkv19)
 
 ## Dungeons
 
+- Reach the item on a "shelf" in the D2 sidescroller by placing a block with
+  the cane, riding the Thwomp, and using seeds to run across the gap.
+  [[Video]](https://streamable.com/t88r7)
+- Clip through a shutter door in D2 by standing on the button that opens the
+  door, pushing a Moblin into the doorway, and switching with the Moblin. You
+  need to screen transition immediately after landing; otherwise you'll be
+  treated as if falling into a pit. [[Video]](https://streamable.com/jqquv)
 - Break the northwest crystal in D3 using the switch hook.
   [[Video]](https://streamable.com/e3qgf)
 - Hit the lever for the vanilla D3 boss key chest using a spin slash through
