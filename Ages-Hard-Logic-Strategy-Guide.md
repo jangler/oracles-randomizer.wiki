@@ -1,7 +1,5 @@
 This document details tricks and obscurities that are in Ages hard logic.
 
-**This is a work in progress. Not all hard logic items are documented yet.**
-
 ## General
 
 - Use Mystery Seeds to light torches (1 in 4 chance of success). This is only
@@ -40,6 +38,10 @@ This document details tricks and obscurities that are in Ages hard logic.
 - Patch swordless: push into a corner until all beetles are stacked together,
   then use shield, shovel, scent seeds, switch hook, or boomerang.
   [[Video]](https://streamable.com/iznvd)
+- Enter D6 past and cross the main waterway in Rolling Ridge Base by jumping
+  into and out of the waterfall. Entering from either direction and exiting to
+  the left only require a bomb jump, but exiting to the right requires pegasus
+  seeds. [[Video]](https://streamable.com/sk6r3)
 - Guard skip: Enter Ambi's palace by using pegasus seeds, dropping a scent seed
   on the ground to alert the guards at the entrance, waiting a moment, then
   running past them. Some people use a sword slash to time the duration of the
@@ -84,6 +86,8 @@ This document details tricks and obscurities that are in Ages hard logic.
   Darknut across the bridge using sword, then switch hooking it. The last two
   sword slashes before transitioning to the bridge room should be high pitch,
   then mid pitch. [[Video]](https://streamable.com/guma6)
+- Walk diagonally across the corners of pits in the D6 present cube puzzle. [No
+  video.]
 
 ## Not in logic because you could softlock but still cool
 
